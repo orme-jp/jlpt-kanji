@@ -43,7 +43,9 @@ Languages (44): en English, fr French, es Spanish, de German, it Italian, pl Pol
 
 - Readings and English meanings: [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project); example words: [JMdict](https://www.edrdg.org/wiki/index.php/JMdict-EDICT_Dictionary_Project). Both are the property of the [Electronic Dictionary Research and Development Group](https://www.edrdg.org/) and used in conformance with the Group's [licence](https://www.edrdg.org/edrdg/licence.html) (CC BY-SA 4.0).
 - JLPT levels: Jonathan Waller's lists ([tanos.co.uk](http://www.tanos.co.uk/jlpt/), CC BY), via [kanji-data](https://github.com/davidluzgouveia/kanji-data) (MIT).
-- Readings and meanings for N5 and N4 were chosen by hand for beginners. Meanings in languages other than English were translated for the Kanji Key app and may contain mistakes: issues and pull requests are welcome.
+- How readings and meanings were chosen: for the N5 and N4 kanji, each row has one reading (the most common one, with okurigana) and one short meaning, chosen together in a single table so that they match; rarer readings were left out. For N3–N1, the reading is picked by a simple rule and the meaning is the first one or two English meanings in KANJIDIC2.
+- Example words are JMdict entries with a priority tag (news1, ichi1, spec1, spec2 or gai1) that contain the kanji: 2 per kanji for N5–N2, 3 for N1.
+- **Meanings in languages other than English (for kanji and example words) were machine-translated from the English with an LLM (Claude) and have not been reviewed by native speakers.** They may contain mistakes: issues and pull requests are welcome. English meanings come from KANJIDIC2 and JMdict; their French, Spanish and German glosses were not used.
 
 This dataset is shared under [CC BY-SA 4.0](LICENSE). If you use it, please credit the sources above and link to this repository.
 
